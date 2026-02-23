@@ -48,7 +48,7 @@ The CRM project is built using the following technologies:
 Download and install WAMP Server
 Clone the repository:
 ```bash
-git clone <https://github.com/divyakp88/CRM-Ticket-Module>
+git clone <https://github.com/anshika4137/CRM-Ticket-Module>
 ```
 2. **Create Database**  
    - Open `phpMyAdmin`
